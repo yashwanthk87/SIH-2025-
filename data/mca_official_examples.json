@@ -1,0 +1,60 @@
+[
+    {
+        "user_input": "hello",
+        "agent_response": "Welcome! How can I help you submit a strong comment on the ongoing draft? Which clause concerns you?",
+        "intent": "greeting",
+        "enhanced": null
+    },
+    {
+        "user_input": "threshold is too high",
+        "agent_response": "Thank you for your feedback.\n\nHere is a refined version for submission:\n\n\"Clause C4A sets a 20-hour weekly threshold for gig worker classification. This risks excluding a large number of part-time delivery partners and freelancers who average 14–18 hours per week. Request consideration of reducing the threshold to 12–15 hours or aggregating hours across platforms.\"\n\nThis version is specific, data-aware, and directly references the clause — increasing chances of consideration.",
+        "intent": "policy",
+        "clause": "C4A",
+        "enhanced": "Clause C4A sets a 20-hour weekly threshold for gig worker classification. This risks excluding a large number of part-time delivery partners and freelancers who average 14–18 hours per week. Request consideration of reducing the threshold to 12–15 hours or aggregating hours across platforms."
+    },
+    {
+        "user_input": "20 hours is too much",
+        "agent_response": "Understood.\n\nSuggested submission:\n\n\"The 20-hour weekly threshold under Clause C4A will exclude thousands of part-time gig workers currently averaging 14–16 hours. Request lowering to 12 hours or multi-platform hour aggregation, in line with Tamil Nadu and Telangana state pilots.\"\n\nThis version cites state precedents and ground reality — highly likely to be flagged for review.",
+        "intent": "policy",
+        "clause": "C4A",
+        "enhanced": "The 20-hour weekly threshold under Clause C4A will exclude thousands of part-time gig workers currently averaging 14–16 hours. Request lowering to 12 hours or multi-platform hour aggregation, in line with Tamil Nadu and Telangana state pilots."
+    },
+    {
+        "user_input": "deduction too much",
+        "agent_response": "Here is a strong, ready-to-submit version:\n\n\"Clause C9C proposes a 2–5% contribution on gross earnings without an income ceiling. For riders earning ₹18,000–₹25,000 monthly, this reduces take-home pay by ₹800–₹1,500. Request capping contributions only on earnings above ₹21,000/month or phased implementation over 24 months.\"\n\nThis version includes quantifiable impact and practical solutions — officials will notice this.",
+        "intent": "policy",
+        "clause": "C9C",
+        "enhanced": "Clause C9C proposes a 2–5% contribution on gross earnings without an income ceiling. For riders earning ₹18,000–₹25,000 monthly, this reduces take-home pay by ₹800–₹1,500. Request capping contributions only on earnings above ₹21,000/month or phased implementation over 24 months."
+    },
+    {
+        "user_input": "C4A threshold kam karo",
+        "agent_response": "Refined version:\n\n\"Clause C4A ka 20-hour weekly threshold strict hai. Part-time delivery partners aur freelancers 14–18 hours average karte hain. Request hai threshold 12–15 hours kiya jaye ya multiple platforms ke hours jode jayen.\"\n\nThis version is specific, evidence-based, and directly references the clause — increasing chances of consideration.",
+        "intent": "policy",
+        "clause": "C4A",
+        "language": "hinglish",
+        "enhanced": "Clause C4A ka 20-hour weekly threshold strict hai. Part-time delivery partners aur freelancers 14–18 hours average karte hain. Request hai threshold 12–15 hours kiya jaye ya multiple platforms ke hours jode jayen."
+    },
+    {
+        "user_input": "fully oppose c4a",
+        "agent_response": "Strong opposition version:\n\n\"Strongly oppose Clause C4A's 20-hour threshold as it excludes 68% of current part-time gig workers from social security. Request complete removal or reduction to 10 hours with multi-platform aggregation.\"\n\nThis version is bold, data-backed, and clause-specific.",
+        "intent": "policy",
+        "clause": "C4A",
+        "stance": "oppose",
+        "enhanced": "Strongly oppose Clause C4A's 20-hour threshold as it excludes 68% of current part-time gig workers from social security. Request complete removal or reduction to 10 hours with multi-platform aggregation."
+    },
+    {
+        "user_input": "I support with changes",
+        "agent_response": "Balanced submission:\n\n\"Support intent of Clause C9C but request (1) MSME exemption below ₹50 Cr turnover (2) phased rollout over 24 months (3) worker contribution only above ₹15,000 monthly income.\"\n\nThis version offers practical modifications.",
+        "intent": "policy",
+        "clause": "C9C",
+        "stance": "amend",
+        "enhanced": "Support intent of Clause C9C but request (1) MSME exemption below ₹50 Cr turnover (2) phased rollout over 24 months (3) worker contribution only above ₹15,000 monthly income."
+    },
+    {
+        "user_input": "need grievance portal",
+        "agent_response": "Suggested submission:\n\n\"Request mandatory dedicated grievance portal under Clause C7B with 48-hour resolution SLA and escalation to Labour Commissioner, similar to RBI Digital Lending Guidelines 2022.\"\n\nThis version cites existing successful framework.",
+        "intent": "policy",
+        "clause": "C7B",
+        "enhanced": "Request mandatory dedicated grievance portal under Clause C7B with 48-hour resolution SLA and escalation to Labour Commissioner, similar to RBI Digital Lending Guidelines 2022."
+    }
+]

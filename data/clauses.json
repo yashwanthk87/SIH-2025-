@@ -1,0 +1,17 @@
+{
+    "C4A": {
+        "title": "Gig Worker Classification (20-hour threshold)",
+        "description": "Workers exceeding 20 hours/week on a platform qualify for PF, ESIC, and gratuity",
+        "text": "Clause C4A: A gig worker shall be classified as an employee for the purposes of social security benefits if they log more than 20 hours per week on a single digital platform. Such workers shall be entitled to Provident Fund, Employee State Insurance, and Gratuity benefits."
+    },
+    "C7B": {
+        "title": "Platform Transparency & Algorithmic Disclosure",
+        "description": "Platforms must disclose algorithmic rating systems and grievance mechanisms",
+        "text": "Clause C7B: Digital platforms must disclose the parameters of algorithmic rating systems, work allocation logic, and surge pricing mechanisms to all registered workers. A dedicated grievance redressal officer must be appointed for dispute resolution."
+    },
+    "C9C": {
+        "title": "Gig Workers Welfare Fund (2% levy)",
+        "description": "Aggregators contribute 2% of annual turnover for social security, health insurance, and life cover",
+        "text": "Clause C9C: A Gig Workers Welfare Fund shall be established. Aggregators shall contribute 2% of their annual turnover towards this fund. The corpus shall be utilized for providing health insurance, life cover, and maternity benefits to registered gig workers."
+    }
+}

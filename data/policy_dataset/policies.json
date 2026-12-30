@@ -1,0 +1,758 @@
+[
+  {
+    "policy_id": "P0001",
+    "policy_name": "Aadhaar (Targeted Delivery of Financial and Other Subsidies) Act",
+    "region": "India",
+    "year": 2016,
+    "policy_summary": "Aadhaar (Targeted Delivery of Financial and Other Subsidies) Act (India, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0002",
+    "policy_name": "Goods and Services Tax (GST) Act",
+    "region": "India",
+    "year": 2017,
+    "policy_summary": "Goods and Services Tax (GST) Act (India, enacted 2017) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0003",
+    "policy_name": "Right to Information Act",
+    "region": "India",
+    "year": 2005,
+    "policy_summary": "Right to Information Act (India, enacted 2005) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0004",
+    "policy_name": "National Food Security Act",
+    "region": "India",
+    "year": 2013,
+    "policy_summary": "National Food Security Act (India, enacted 2013) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0005",
+    "policy_name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "region": "India",
+    "year": 2005,
+    "policy_summary": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) (India, enacted 2005) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0006",
+    "policy_name": "Juvenile Justice (Care and Protection of Children) Act",
+    "region": "India",
+    "year": 2015,
+    "policy_summary": "Juvenile Justice (Care and Protection of Children) Act (India, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0007",
+    "policy_name": "Consumer Protection Act",
+    "region": "India",
+    "year": 2019,
+    "policy_summary": "Consumer Protection Act (India, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0008",
+    "policy_name": "Companies Act (significant amendments - 2013)",
+    "region": "India",
+    "year": 2013,
+    "policy_summary": "Companies Act (significant amendments - 2013) (India, enacted 2013) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0009",
+    "policy_name": "Information Technology Act (amendments and rules)",
+    "region": "India",
+    "year": 2000,
+    "policy_summary": "Information Technology Act (amendments and rules) (India, enacted 2000) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0010",
+    "policy_name": "Real Estate (Regulation and Development) Act (RERA)",
+    "region": "India",
+    "year": 2016,
+    "policy_summary": "Real Estate (Regulation and Development) Act (RERA) (India, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0011",
+    "policy_name": "Reservation policies (various state and national acts)",
+    "region": "India",
+    "year": 1950,
+    "policy_summary": "Reservation policies (various state and national acts) (India, enacted 1950) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0012",
+    "policy_name": "Abolition of Triple Talaq (Muslim Women (Protection of Rights on Marriage) Act)",
+    "region": "India",
+    "year": 2019,
+    "policy_summary": "Abolition of Triple Talaq (Muslim Women (Protection of Rights on Marriage) Act) (India, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0013",
+    "policy_name": "Demonetisation policy (2016) - legal framework and notifications",
+    "region": "India",
+    "year": 2016,
+    "policy_summary": "Demonetisation policy (2016) - legal framework and notifications (India, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0014",
+    "policy_name": "Forest Rights Act (Scheduled Tribes and Other Traditional Forest Dwellers)",
+    "region": "India",
+    "year": 2006,
+    "policy_summary": "Forest Rights Act (Scheduled Tribes and Other Traditional Forest Dwellers) (India, enacted 2006) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0015",
+    "policy_name": "Protection of Civil Rights Act (Amendments)",
+    "region": "India",
+    "year": 1955,
+    "policy_summary": "Protection of Civil Rights Act (Amendments) (India, enacted 1955) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0016",
+    "policy_name": "Securities and Exchange Board of India (SEBI) Regulations (various)",
+    "region": "India",
+    "year": 1992,
+    "policy_summary": "Securities and Exchange Board of India (SEBI) Regulations (various) (India, enacted 1992) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0017",
+    "policy_name": "National Health Policy (2017) - implementation measures",
+    "region": "India",
+    "year": 2017,
+    "policy_summary": "National Health Policy (2017) - implementation measures (India, enacted 2017) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0018",
+    "policy_name": "National Education Policy (NEP) 2020 - implementation guidelines",
+    "region": "India",
+    "year": 2020,
+    "policy_summary": "National Education Policy (NEP) 2020 - implementation guidelines (India, enacted 2020) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0019",
+    "policy_name": "Right to Education Act (RTE)",
+    "region": "India",
+    "year": 2009,
+    "policy_summary": "Right to Education Act (RTE) (India, enacted 2009) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0020",
+    "policy_name": "Motor Vehicles (Amendment) Act",
+    "region": "India",
+    "year": 2019,
+    "policy_summary": "Motor Vehicles (Amendment) Act (India, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0021",
+    "policy_name": "Telecom Regulatory Framework & TRAI measures (various)",
+    "region": "India",
+    "year": 1997,
+    "policy_summary": "Telecom Regulatory Framework & TRAI measures (various) (India, enacted 1997) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0022",
+    "policy_name": "Public Distribution System reforms (policy measures)",
+    "region": "India",
+    "year": 1990,
+    "policy_summary": "Public Distribution System reforms (policy measures) (India, enacted 1990) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0023",
+    "policy_name": "Food Safety and Standards Act (FSSAI)",
+    "region": "India",
+    "year": 2006,
+    "policy_summary": "Food Safety and Standards Act (FSSAI) (India, enacted 2006) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0024",
+    "policy_name": "Chemical Weapons Convention implementation (CWC rules)",
+    "region": "India",
+    "year": 2000,
+    "policy_summary": "Chemical Weapons Convention implementation (CWC rules) (India, enacted 2000) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0025",
+    "policy_name": "Integrated Child Development Services (ICDS) policy updates",
+    "region": "India",
+    "year": 1975,
+    "policy_summary": "Integrated Child Development Services (ICDS) policy updates (India, enacted 1975) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0026",
+    "policy_name": "Labour Code reforms (consolidation of labour laws)",
+    "region": "India",
+    "year": 2020,
+    "policy_summary": "Labour Code reforms (consolidation of labour laws) (India, enacted 2020) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0027",
+    "policy_name": "Urban Development / Smart Cities Mission policy measures",
+    "region": "India",
+    "year": 2015,
+    "policy_summary": "Urban Development / Smart Cities Mission policy measures (India, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0028",
+    "policy_name": "Affordable Care Act (ACA / Obamacare)",
+    "region": "USA",
+    "year": 2010,
+    "policy_summary": "Affordable Care Act (ACA / Obamacare) (USA, enacted 2010) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0029",
+    "policy_name": "Clean Air Act (major amendments)",
+    "region": "USA",
+    "year": 1970,
+    "policy_summary": "Clean Air Act (major amendments) (USA, enacted 1970) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0030",
+    "policy_name": "Clean Water Act",
+    "region": "USA",
+    "year": 1972,
+    "policy_summary": "Clean Water Act (USA, enacted 1972) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0031",
+    "policy_name": "Dodd-Frank Wall Street Reform and Consumer Protection Act",
+    "region": "USA",
+    "year": 2010,
+    "policy_summary": "Dodd-Frank Wall Street Reform and Consumer Protection Act (USA, enacted 2010) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0032",
+    "policy_name": "Health Insurance Portability and Accountability Act (HIPAA)",
+    "region": "USA",
+    "year": 1996,
+    "policy_summary": "Health Insurance Portability and Accountability Act (HIPAA) (USA, enacted 1996) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0033",
+    "policy_name": "Americans with Disabilities Act (ADA)",
+    "region": "USA",
+    "year": 1990,
+    "policy_summary": "Americans with Disabilities Act (ADA) (USA, enacted 1990) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0034",
+    "policy_name": "Civil Rights Act (1964) - major enforcement rules",
+    "region": "USA",
+    "year": 1964,
+    "policy_summary": "Civil Rights Act (1964) - major enforcement rules (USA, enacted 1964) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0035",
+    "policy_name": "Patriot Act (USA PATRIOT Act)",
+    "region": "USA",
+    "year": 2001,
+    "policy_summary": "Patriot Act (USA PATRIOT Act) (USA, enacted 2001) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0036",
+    "policy_name": "Social Security Act Amendments (Medicare/Medicaid expansions)",
+    "region": "USA",
+    "year": 1965,
+    "policy_summary": "Social Security Act Amendments (Medicare/Medicaid expansions) (USA, enacted 1965) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0037",
+    "policy_name": "Voting Rights Act (various amendments and enforcement rules)",
+    "region": "USA",
+    "year": 1965,
+    "policy_summary": "Voting Rights Act (various amendments and enforcement rules) (USA, enacted 1965) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0038",
+    "policy_name": "Endangered Species Act",
+    "region": "USA",
+    "year": 1973,
+    "policy_summary": "Endangered Species Act (USA, enacted 1973) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0039",
+    "policy_name": "Federal Clean Energy / Emission standards (EPA rules)",
+    "region": "USA",
+    "year": 2000,
+    "policy_summary": "Federal Clean Energy / Emission standards (EPA rules) (USA, enacted 2000) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0040",
+    "policy_name": "Family and Medical Leave Act (FMLA)",
+    "region": "USA",
+    "year": 1993,
+    "policy_summary": "Family and Medical Leave Act (FMLA) (USA, enacted 1993) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0041",
+    "policy_name": "Gun Control and Background Check regulations (various)",
+    "region": "USA",
+    "year": 1993,
+    "policy_summary": "Gun Control and Background Check regulations (various) (USA, enacted 1993) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0042",
+    "policy_name": "Occupational Safety and Health Act (OSHA regulations)",
+    "region": "USA",
+    "year": 1970,
+    "policy_summary": "Occupational Safety and Health Act (OSHA regulations) (USA, enacted 1970) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0043",
+    "policy_name": "Federal Trade Commission (FTC) consumer protection rules",
+    "region": "USA",
+    "year": 1914,
+    "policy_summary": "Federal Trade Commission (FTC) consumer protection rules (USA, enacted 1914) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0044",
+    "policy_name": "Food Safety Modernization Act (FSMA)",
+    "region": "USA",
+    "year": 2011,
+    "policy_summary": "Food Safety Modernization Act (FSMA) (USA, enacted 2011) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0045",
+    "policy_name": "No Child Left Behind / Every Student Succeeds Act (ESSA)",
+    "region": "USA",
+    "year": 2001,
+    "policy_summary": "No Child Left Behind / Every Student Succeeds Act (ESSA) (USA, enacted 2001) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0046",
+    "policy_name": "Immigration Reform measures (various enacted rules)",
+    "region": "USA",
+    "year": 1996,
+    "policy_summary": "Immigration Reform measures (various enacted rules) (USA, enacted 1996) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0047",
+    "policy_name": "Energy Policy Act measures (various)",
+    "region": "USA",
+    "year": 2005,
+    "policy_summary": "Energy Policy Act measures (various) (USA, enacted 2005) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0048",
+    "policy_name": "Telecommunications Act updates (FCC rules)",
+    "region": "USA",
+    "year": 1996,
+    "policy_summary": "Telecommunications Act updates (FCC rules) (USA, enacted 1996) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0049",
+    "policy_name": "Clean Power Plan (and successor rules)",
+    "region": "USA",
+    "year": 2015,
+    "policy_summary": "Clean Power Plan (and successor rules) (USA, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0050",
+    "policy_name": "Federal Drug Administration (FDA) food & drug regulatory updates",
+    "region": "USA",
+    "year": 1906,
+    "policy_summary": "Federal Drug Administration (FDA) food & drug regulatory updates (USA, enacted 1906) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0051",
+    "policy_name": "Payment Card Industry / Financial data rules (e.g., anti-fraud)",
+    "region": "USA",
+    "year": 2000,
+    "policy_summary": "Payment Card Industry / Financial data rules (e.g., anti-fraud) (USA, enacted 2000) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0052",
+    "policy_name": "Net Neutrality rules (FCC) - implemented periods",
+    "region": "USA",
+    "year": 2015,
+    "policy_summary": "Net Neutrality rules (FCC) - implemented periods (USA, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0053",
+    "policy_name": "Privacy Shield (transatlantic frameworks historically)",
+    "region": "USA",
+    "year": 2016,
+    "policy_summary": "Privacy Shield (transatlantic frameworks historically) (USA, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0054",
+    "policy_name": "Brownfields / Superfund environmental remediation rules",
+    "region": "USA",
+    "year": 1980,
+    "policy_summary": "Brownfields / Superfund environmental remediation rules (USA, enacted 1980) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0055",
+    "policy_name": "National Environmental Policy Act (NEPA) procedural rules",
+    "region": "USA",
+    "year": 1969,
+    "policy_summary": "National Environmental Policy Act (NEPA) procedural rules (USA, enacted 1969) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0056",
+    "policy_name": "Transportation Safety rules (FAA / NHTSA regulations)",
+    "region": "USA",
+    "year": 1958,
+    "policy_summary": "Transportation Safety rules (FAA / NHTSA regulations) (USA, enacted 1958) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0057",
+    "policy_name": "General Data Protection Regulation (GDPR)",
+    "region": "EU",
+    "year": 2018,
+    "policy_summary": "General Data Protection Regulation (GDPR) (EU, enacted 2018) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0058",
+    "policy_name": "EU Emissions Trading System (EU ETS reforms)",
+    "region": "EU",
+    "year": 2005,
+    "policy_summary": "EU Emissions Trading System (EU ETS reforms) (EU, enacted 2005) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0059",
+    "policy_name": "REACH (Registration, Evaluation, Authorization and Restriction of Chemicals)",
+    "region": "EU",
+    "year": 2007,
+    "policy_summary": "REACH (Registration, Evaluation, Authorization and Restriction of Chemicals) (EU, enacted 2007) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0060",
+    "policy_name": "Common Agricultural Policy (CAP) reforms",
+    "region": "EU",
+    "year": 1962,
+    "policy_summary": "Common Agricultural Policy (CAP) reforms (EU, enacted 1962) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0061",
+    "policy_name": "Digital Markets Act (DMA)",
+    "region": "EU",
+    "year": 2022,
+    "policy_summary": "Digital Markets Act (DMA) (EU, enacted 2022) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0062",
+    "policy_name": "Digital Services Act (DSA)",
+    "region": "EU",
+    "year": 2022,
+    "policy_summary": "Digital Services Act (DSA) (EU, enacted 2022) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0063",
+    "policy_name": "NIS Directive (Network and Information Security)",
+    "region": "EU",
+    "year": 2016,
+    "policy_summary": "NIS Directive (Network and Information Security) (EU, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0064",
+    "policy_name": "EU Green Deal packages (implementation measures)",
+    "region": "EU",
+    "year": 2019,
+    "policy_summary": "EU Green Deal packages (implementation measures) (EU, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0065",
+    "policy_name": "EU Battery Regulation",
+    "region": "EU",
+    "year": 2020,
+    "policy_summary": "EU Battery Regulation (EU, enacted 2020) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0066",
+    "policy_name": "Circular Economy Action Plan measures",
+    "region": "EU",
+    "year": 2020,
+    "policy_summary": "Circular Economy Action Plan measures (EU, enacted 2020) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0067",
+    "policy_name": "EU Energy Performance of Buildings Directive",
+    "region": "EU",
+    "year": 2010,
+    "policy_summary": "EU Energy Performance of Buildings Directive (EU, enacted 2010) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0068",
+    "policy_name": "EU Consumer Rights Directive (various updates)",
+    "region": "EU",
+    "year": 2011,
+    "policy_summary": "EU Consumer Rights Directive (various updates) (EU, enacted 2011) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0069",
+    "policy_name": "EU Fisheries Common Policy measures",
+    "region": "EU",
+    "year": 1983,
+    "policy_summary": "EU Fisheries Common Policy measures (EU, enacted 1983) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0070",
+    "policy_name": "EU Tax Transparency / Anti-Tax Avoidance rules",
+    "region": "EU",
+    "year": 2016,
+    "policy_summary": "EU Tax Transparency / Anti-Tax Avoidance rules (EU, enacted 2016) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0071",
+    "policy_name": "Cross-border Insolvency / insolvency regulations",
+    "region": "EU",
+    "year": 2015,
+    "policy_summary": "Cross-border Insolvency / insolvency regulations (EU, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0072",
+    "policy_name": "EU Whistleblowing Directive",
+    "region": "EU",
+    "year": 2019,
+    "policy_summary": "EU Whistleblowing Directive (EU, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0073",
+    "policy_name": "Medical Devices Regulation (MDR)",
+    "region": "EU",
+    "year": 2017,
+    "policy_summary": "Medical Devices Regulation (MDR) (EU, enacted 2017) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0074",
+    "policy_name": "Payment Services Directive 2 (PSD2)",
+    "region": "EU",
+    "year": 2015,
+    "policy_summary": "Payment Services Directive 2 (PSD2) (EU, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0075",
+    "policy_name": "EU Platform-to-Business Regulation",
+    "region": "EU",
+    "year": 2019,
+    "policy_summary": "EU Platform-to-Business Regulation (EU, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0076",
+    "policy_name": "Urban Waste Management / Landfill Directive measures",
+    "region": "EU",
+    "year": 1999,
+    "policy_summary": "Urban Waste Management / Landfill Directive measures (EU, enacted 1999) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0077",
+    "policy_name": "Data Governance Act",
+    "region": "EU",
+    "year": 2022,
+    "policy_summary": "Data Governance Act (EU, enacted 2022) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0078",
+    "policy_name": "Data Protection Act 2018 (UK implementation of GDPR)",
+    "region": "UK",
+    "year": 2018,
+    "policy_summary": "Data Protection Act 2018 (UK implementation of GDPR) (UK, enacted 2018) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0079",
+    "policy_name": "Brexit: European Union (Withdrawal) Act",
+    "region": "UK",
+    "year": 2018,
+    "policy_summary": "Brexit: European Union (Withdrawal) Act (UK, enacted 2018) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0080",
+    "policy_name": "Climate Change Act 2008 (carbon targets & updates)",
+    "region": "UK",
+    "year": 2008,
+    "policy_summary": "Climate Change Act 2008 (carbon targets & updates) (UK, enacted 2008) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0081",
+    "policy_name": "National Health Service reform measures (various)",
+    "region": "UK",
+    "year": 1948,
+    "policy_summary": "National Health Service reform measures (various) (UK, enacted 1948) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0082",
+    "policy_name": "Equality Act 2010",
+    "region": "UK",
+    "year": 2010,
+    "policy_summary": "Equality Act 2010 (UK, enacted 2010) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0083",
+    "policy_name": "UK's Clean Air Strategy implementation",
+    "region": "UK",
+    "year": 2019,
+    "policy_summary": "UK's Clean Air Strategy implementation (UK, enacted 2019) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0084",
+    "policy_name": "Modern Slavery Act 2015",
+    "region": "UK",
+    "year": 2015,
+    "policy_summary": "Modern Slavery Act 2015 (UK, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0085",
+    "policy_name": "UK Digital Strategy and Online Safety Bill measures",
+    "region": "UK",
+    "year": 2021,
+    "policy_summary": "UK Digital Strategy and Online Safety Bill measures (UK, enacted 2021) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0086",
+    "policy_name": "National Insurance / welfare policy changes (various)",
+    "region": "UK",
+    "year": 1946,
+    "policy_summary": "National Insurance / welfare policy changes (various) (UK, enacted 1946) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0087",
+    "policy_name": "Planning Act reforms and housing policies (various)",
+    "region": "UK",
+    "year": 2008,
+    "policy_summary": "Planning Act reforms and housing policies (various) (UK, enacted 2008) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0088",
+    "policy_name": "Education Act reforms (various significant updates)",
+    "region": "UK",
+    "year": 1944,
+    "policy_summary": "Education Act reforms (various significant updates) (UK, enacted 1944) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0089",
+    "policy_name": "Cannabis Act (legalization of recreational cannabis)",
+    "region": "Canada",
+    "year": 2018,
+    "policy_summary": "Cannabis Act (legalization of recreational cannabis) (Canada, enacted 2018) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0090",
+    "policy_name": "Personal Information Protection and Electronic Documents Act (PIPEDA)",
+    "region": "Canada",
+    "year": 2000,
+    "policy_summary": "Personal Information Protection and Electronic Documents Act (PIPEDA) (Canada, enacted 2000) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0091",
+    "policy_name": "Canadian Environmental Protection Act (CEPA) reforms",
+    "region": "Canada",
+    "year": 1999,
+    "policy_summary": "Canadian Environmental Protection Act (CEPA) reforms (Canada, enacted 1999) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0092",
+    "policy_name": "Canada Health Act measures (federal-provincial frameworks)",
+    "region": "Canada",
+    "year": 1984,
+    "policy_summary": "Canada Health Act measures (federal-provincial frameworks) (Canada, enacted 1984) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0093",
+    "policy_name": "Indigenous Rights / Land Claims settlements and acts",
+    "region": "Canada",
+    "year": 1982,
+    "policy_summary": "Indigenous Rights / Land Claims settlements and acts (Canada, enacted 1982) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0094",
+    "policy_name": "Access to Information Act updates",
+    "region": "Canada",
+    "year": 1983,
+    "policy_summary": "Access to Information Act updates (Canada, enacted 1983) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0095",
+    "policy_name": "Employment Insurance reforms and labour standards",
+    "region": "Canada",
+    "year": 1996,
+    "policy_summary": "Employment Insurance reforms and labour standards (Canada, enacted 1996) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0096",
+    "policy_name": "Carbon pricing / federal carbon pricing backstop",
+    "region": "Canada",
+    "year": 2018,
+    "policy_summary": "Carbon pricing / federal carbon pricing backstop (Canada, enacted 2018) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0097",
+    "policy_name": "Competition Act updates (antitrust rules)",
+    "region": "Canada",
+    "year": 1986,
+    "policy_summary": "Competition Act updates (antitrust rules) (Canada, enacted 1986) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0098",
+    "policy_name": "Safe Food for Canadians Act",
+    "region": "Canada",
+    "year": 2012,
+    "policy_summary": "Safe Food for Canadians Act (Canada, enacted 2012) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0099",
+    "policy_name": "National Disability Insurance Scheme (NDIS) Act",
+    "region": "Australia",
+    "year": 2013,
+    "policy_summary": "National Disability Insurance Scheme (NDIS) Act (Australia, enacted 2013) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0100",
+    "policy_name": "Privacy Act 1988 (and updates)",
+    "region": "Australia",
+    "year": 1988,
+    "policy_summary": "Privacy Act 1988 (and updates) (Australia, enacted 1988) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0101",
+    "policy_name": "Fair Work Act 2009",
+    "region": "Australia",
+    "year": 2009,
+    "policy_summary": "Fair Work Act 2009 (Australia, enacted 2009) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0102",
+    "policy_name": "Carbon pricing / Emissions Reduction policies (various)",
+    "region": "Australia",
+    "year": 2011,
+    "policy_summary": "Carbon pricing / Emissions Reduction policies (various) (Australia, enacted 2011) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0103",
+    "policy_name": "Australian Migration Act measures (various)",
+    "region": "Australia",
+    "year": 1958,
+    "policy_summary": "Australian Migration Act measures (various) (Australia, enacted 1958) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0104",
+    "policy_name": "Competition and Consumer Act (ACCC rules)",
+    "region": "Australia",
+    "year": 2010,
+    "policy_summary": "Competition and Consumer Act (ACCC rules) (Australia, enacted 2010) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0105",
+    "policy_name": "Native Title Act (land rights)",
+    "region": "Australia",
+    "year": 1993,
+    "policy_summary": "Native Title Act (land rights) (Australia, enacted 1993) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0106",
+    "policy_name": "National Health reforms / Medicare policy measures",
+    "region": "Australia",
+    "year": 1984,
+    "policy_summary": "National Health reforms / Medicare policy measures (Australia, enacted 1984) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0107",
+    "policy_name": "Biosecurity Act (modernized)",
+    "region": "Australia",
+    "year": 2015,
+    "policy_summary": "Biosecurity Act (modernized) (Australia, enacted 2015) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  },
+  {
+    "policy_id": "P0108",
+    "policy_name": "Renewable Energy Target / Clean Energy policies",
+    "region": "Australia",
+    "year": 2001,
+    "policy_summary": "Renewable Energy Target / Clean Energy policies (Australia, enacted 2001) - policy/regulatory framework covering sectoral rules, implementation measures, and stakeholder obligations."
+  }
+]
